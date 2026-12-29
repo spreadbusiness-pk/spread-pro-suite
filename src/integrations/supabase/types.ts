@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "17.1"
   }
   public: {
     Tables: {
@@ -24,6 +24,7 @@ export type Database = {
           unit: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -61,6 +62,7 @@ export type Database = {
           updated_at: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           address?: string | null
@@ -110,6 +112,7 @@ export type Database = {
           website: string | null
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           currency?: string
@@ -151,6 +154,7 @@ export type Database = {
           supplier: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           cost?: number
@@ -193,6 +197,7 @@ export type Database = {
           updated_at: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           branch_id?: string | null
@@ -251,6 +256,7 @@ export type Database = {
           unit: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -296,6 +302,7 @@ export type Database = {
           unit: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           barcode?: string | null
@@ -367,6 +374,7 @@ export type Database = {
           terms: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           advance_payment?: number
           created_at?: string
@@ -427,6 +435,7 @@ export type Database = {
           unit: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -468,6 +477,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           branch_id?: string | null
           colors?: number | null
@@ -529,6 +539,7 @@ export type Database = {
           size: number | null
           uploaded_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           filename: string
@@ -568,9 +579,10 @@ export type Database = {
           order_id: string
           product_id: string | null
           quantity: number
-          specs: Json
+          specs: NonNullable<Json>
           unit: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -579,7 +591,7 @@ export type Database = {
           order_id: string
           product_id?: string | null
           quantity?: number
-          specs?: Json
+          specs?: NonNullable<Json>
           unit?: string
         }
         Update: {
@@ -590,7 +602,7 @@ export type Database = {
           order_id?: string
           product_id?: string | null
           quantity?: number
-          specs?: Json
+          specs?: NonNullable<Json>
           unit?: string
         }
         Relationships: [
@@ -619,6 +631,7 @@ export type Database = {
           order_id: string
           status: Database["public"]["Enums"]["order_status"] | null
         }
+        ComputedFields: never
         Insert: {
           actor_id?: string | null
           created_at?: string
@@ -677,6 +690,7 @@ export type Database = {
           transport_cost: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           binding_cost?: number
           branch_id?: string | null
@@ -771,6 +785,7 @@ export type Database = {
           sheet_size: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           branch_id?: string | null
           brand?: string | null
@@ -823,6 +838,7 @@ export type Database = {
           reference_no: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -872,6 +888,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -893,6 +910,7 @@ export type Database = {
           product_id: string
           qty_per_unit: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -939,6 +957,7 @@ export type Database = {
           status: Database["public"]["Enums"]["production_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_machine_id?: string | null
           completed_at?: string | null
@@ -985,7 +1004,7 @@ export type Database = {
           active: boolean
           category_id: string | null
           created_at: string
-          default_formula: Json
+          default_formula: NonNullable<Json>
           default_machine_id: string | null
           default_unit: string
           description: string | null
@@ -996,11 +1015,12 @@ export type Database = {
           product_size: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           category_id?: string | null
           created_at?: string
-          default_formula?: Json
+          default_formula?: NonNullable<Json>
           default_machine_id?: string | null
           default_unit?: string
           description?: string | null
@@ -1015,7 +1035,7 @@ export type Database = {
           active?: boolean
           category_id?: string | null
           created_at?: string
-          default_formula?: Json
+          default_formula?: NonNullable<Json>
           default_machine_id?: string | null
           default_unit?: string
           description?: string | null
@@ -1052,6 +1072,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -1084,6 +1105,7 @@ export type Database = {
           reference_no: string | null
           reference_type: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -1130,6 +1152,7 @@ export type Database = {
           unit: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -1157,6 +1180,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           branch_id: string
           created_at?: string
@@ -1186,6 +1210,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
